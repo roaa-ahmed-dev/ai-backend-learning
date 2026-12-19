@@ -8,4 +8,5 @@ def tofy():
 def average(A,B):
  return (A+B)/2
 
-tofy()
+tofy() 
+
